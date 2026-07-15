@@ -1,0 +1,7 @@
+{
+  "functions": {
+    "api/hello.ts": {
+      "includeFiles": "data/**"
+    }
+  }
+}
