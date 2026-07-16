@@ -1,0 +1,4 @@
+integrate with an llm like gemini, Give a resume and parse output given in the prd 
+a structured output is required 
+
+mannacrew passport and manna score : will be used a lot 
